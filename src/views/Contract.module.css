@@ -1,0 +1,67 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+.title {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+}
+
+.terms {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: left;
+}
+
+.signatures {
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+
+.sigBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.signBtn {
+    font-size: 0.9rem;
+    min-width: 120px;
+}
+
+.signed {
+    color: #00ff00 !important;
+    border: 1px solid #00ff00 !important;
+}
+
+.lockedBanner {
+    margin-top: 20px;
+    background: linear-gradient(45deg, #ff0000, #550000);
+    padding: 20px;
+    border-radius: 15px;
+    animation: pulse 2s infinite;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.02);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}

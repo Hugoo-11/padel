@@ -1,0 +1,66 @@
+.avatarContainer {
+    position: relative;
+    border-radius: 50%;
+    padding: 3px;
+    background: rgba(255, 255, 255, 0.1);
+    display: inline-block;
+}
+
+.img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.sm {
+    width: 40px;
+    height: 40px;
+}
+
+.md {
+    width: 60px;
+    height: 60px;
+}
+
+.lg {
+    width: 100px;
+    height: 100px;
+}
+
+.xl {
+    width: 150px;
+    height: 150px;
+}
+
+.glow.perch {
+    box-shadow: 0 0 15px var(--neon-pink);
+    border: 2px solid var(--neon-pink);
+}
+
+.glow.paquete {
+    box-shadow: 0 0 15px var(--neon-cyan);
+    border: 2px solid var(--neon-cyan);
+}
+
+.winner .crown {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+
+    50% {
+        transform: translateX(-50%) translateY(-5px);
+    }
+}

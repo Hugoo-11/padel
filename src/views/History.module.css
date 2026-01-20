@@ -1,0 +1,66 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--neon-cyan);
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.matchItem {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid var(--neon-pink);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.matchItem:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+
+.matchHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.winnerTag {
+    color: #ffff00;
+    font-weight: bold;
+}
+
+.matchDetails {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.score {
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+.punishment {
+    font-size: 0.8rem;
+    font-style: italic;
+    color: #ffaa00;
+}
+
+.empty {
+    text-align: center;
+    opacity: 0.5;
+}

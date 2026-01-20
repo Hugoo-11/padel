@@ -1,0 +1,97 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    animation: fadeIn 1s ease;
+}
+
+.title {
+    color: #ff0000;
+    font-size: 2.5rem;
+    text-shadow: 0 0 20px #ff0000;
+    margin-top: 20px;
+}
+
+.loserSection {
+    margin: 20px 0;
+}
+
+.wantedPoster {
+    background: #3e2723;
+    /* Old paper look maybe? Or just dark gritty */
+    background: radial-gradient(circle, #5d4037 0%, #3e2723 100%);
+    padding: 20px;
+    border: 4px solid #8d6e63;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+    transform: rotate(-2deg);
+}
+
+.wantedText {
+    display: block;
+    font-family: 'Courier New', serif;
+    font-weight: bold;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #d7ccc8;
+    letter-spacing: 5px;
+}
+
+.loserName {
+    font-size: 2rem;
+    color: #ff4444;
+    margin-top: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.message {
+    font-size: 1.2rem;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.rouletteSection {
+    margin: 30px 0;
+    width: 100%;
+}
+
+.result {
+    font-size: 1.5rem;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.1s;
+}
+
+.blur {
+    filter: blur(2px);
+    transform: scale(0.98);
+}
+
+.spinBtn {
+    width: 100%;
+    font-size: 1.2rem;
+    padding: 15px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

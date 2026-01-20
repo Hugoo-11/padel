@@ -1,0 +1,105 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.playerInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.setsCount {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 5px;
+    color: #fff;
+}
+
+.setsGrid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.setColumn {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 10px;
+    border-radius: 10px;
+    min-width: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.setHeader {
+    text-align: center;
+    font-size: 0.8rem;
+    opacity: 0.7;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 5px;
+}
+
+.scoreControl {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.scoreNumber {
+    font-size: 2rem;
+    font-weight: 900;
+    font-family: 'Courier New', monospace;
+}
+
+.btnSmall {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.finishContainer {
+    margin-top: 30px;
+    text-align: center;
+    animation: slideUp 0.5s ease;
+}
+
+.winnerBanner {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #ffff00;
+    text-shadow: 0 0 10px #ffff00;
+    margin-bottom: 15px;
+}
+
+.finishBtn {
+    width: 100%;
+    padding: 20px;
+    font-size: 1.2rem;
+    animation: pulse 1s infinite;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
